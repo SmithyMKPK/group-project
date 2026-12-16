@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/audio/ambiance.mp3</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/audio/carstart.mp3</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/audio/soundtrack_01.mp3</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/bullet.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/attack/skeleton-attack_0.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/attack/skeleton-attack_1.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/attack/skeleton-attack_2.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/attack/skeleton-attack_3.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/attack/skeleton-attack_4.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/attack/skeleton-attack_5.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/attack/skeleton-attack_6.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/attack/skeleton-attack_7.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/attack/skeleton-attack_8.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_0.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_1.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_10.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_11.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_12.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_13.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_14.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_15.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_16.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_2.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_3.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_4.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_5.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_6.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_7.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_8.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/idle/skeleton-idle_9.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_0.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_1.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_10.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_11.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_12.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_13.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_14.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_15.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_16.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_2.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_3.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_4.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_5.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_6.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_7.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_8.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/enemy_sprites/move/skeleton-move_9.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/fonts/arial_12.spritefont</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/fonts/arial_50.spritefont</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/fonts/zombies_brainless_150.spritefont</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/fonts/zombies_brainless_50.spritefont</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/item_sprites/car.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/item_sprites/Fist_Icon.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/item_sprites/Handgun_Icon.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/item_sprites/MedKit_Icon.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/item_sprites/Rifle_Icon.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/item_sprites/Shotgun_Icon.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/menu_assets/BACK.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/menu_assets/checked_checkbox.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/menu_assets/CREDITS.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/menu_assets/MenuBackground.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/menu_assets/SETTINGS.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/menu_assets/START.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/menu_assets/unchecked_checkbox.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_0.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_1.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_10.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_11.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_12.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_13.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_14.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_15.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_16.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_17.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_18.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_19.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_2.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_3.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_4.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_5.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_6.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_7.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_8.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/idle/survivor-idle_handgun_9.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_0.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_1.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_10.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_11.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_12.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_13.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_14.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_15.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_16.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_17.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_18.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_19.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_2.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_3.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_4.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_5.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_6.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_7.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_8.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/move/survivor-move_handgun_9.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/shoot/survivor-shoot_handgun_0.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/shoot/survivor-shoot_handgun_1.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_1/shoot/survivor-shoot_handgun_2.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_0.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_1.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_10.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_11.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_12.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_13.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_14.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_15.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_16.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_17.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_18.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_19.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_2.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_3.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_4.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_5.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_6.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_7.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_8.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/idle/survivor-idle_shotgun_9.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_0.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_1.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_10.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_11.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_12.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_13.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_14.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_15.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_16.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_17.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_18.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_19.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_2.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_3.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_4.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_5.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_6.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_7.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_8.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/move/survivor-move_shotgun_9.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/shoot/survivor-shoot_shotgun_0.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/shoot/survivor-shoot_shotgun_1.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_2/shoot/survivor-shoot_shotgun_2.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_0.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_1.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_10.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_11.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_12.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_13.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_14.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_15.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_16.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_17.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_18.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_19.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_2.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_3.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_4.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_5.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_6.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_7.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_8.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/idle/survivor-idle_rifle_9.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_0.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_1.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_10.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_11.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_12.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_13.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_14.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_15.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_16.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_17.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_18.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_19.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_2.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_3.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_4.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_5.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_6.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_7.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_8.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/move/survivor-move_rifle_9.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/shoot/survivor-shoot_rifle_0.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/shoot/survivor-shoot_rifle_1.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/player_sprites/gun_3/shoot/survivor-shoot_rifle_2.png</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/shot.mp3</File>
+    <File>C:/Projects/Github Repos/aas5365-IGME/IGME-106/Team Project/Content/tilesets/neighborhood_tileset.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_0</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_1</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_10</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_11</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_12</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_13</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_14</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_15</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_16</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_17</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_18</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_19</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_2</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_3</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_4</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_5</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_6</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_7</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_8</File>
+    <File>player_sprites/gun_1/idle/survivor-idle_handgun_9</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_0</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_1</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_10</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_11</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_12</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_13</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_14</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_15</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_16</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_17</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_18</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_19</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_2</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_3</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_4</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_5</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_6</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_7</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_8</File>
+    <File>player_sprites/gun_1/move/survivor-move_handgun_9</File>
+    <File>player_sprites/gun_1/shoot/survivor-shoot_handgun_0</File>
+    <File>player_sprites/gun_1/shoot/survivor-shoot_handgun_1</File>
+    <File>player_sprites/gun_1/shoot/survivor-shoot_handgun_2</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_0</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_1</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_10</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_11</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_12</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_13</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_14</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_15</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_16</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_17</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_18</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_19</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_2</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_3</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_4</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_5</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_6</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_7</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_8</File>
+    <File>player_sprites/gun_2/idle/survivor-idle_shotgun_9</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_0</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_1</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_10</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_11</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_12</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_13</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_14</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_15</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_16</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_17</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_18</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_19</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_2</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_3</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_4</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_5</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_6</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_7</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_8</File>
+    <File>player_sprites/gun_2/move/survivor-move_shotgun_9</File>
+    <File>player_sprites/gun_2/shoot/survivor-shoot_shotgun_0</File>
+    <File>player_sprites/gun_2/shoot/survivor-shoot_shotgun_1</File>
+    <File>player_sprites/gun_2/shoot/survivor-shoot_shotgun_2</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_0</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_1</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_10</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_11</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_12</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_13</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_14</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_15</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_16</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_17</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_18</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_19</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_2</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_3</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_4</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_5</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_6</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_7</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_8</File>
+    <File>player_sprites/gun_3/idle/survivor-idle_rifle_9</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_0</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_1</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_10</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_11</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_12</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_13</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_14</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_15</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_16</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_17</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_18</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_19</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_2</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_3</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_4</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_5</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_6</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_7</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_8</File>
+    <File>player_sprites/gun_3/move/survivor-move_rifle_9</File>
+    <File>player_sprites/gun_3/shoot/survivor-shoot_rifle_0</File>
+    <File>player_sprites/gun_3/shoot/survivor-shoot_rifle_1</File>
+    <File>player_sprites/gun_3/shoot/survivor-shoot_rifle_2</File>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

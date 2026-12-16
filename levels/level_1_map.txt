@@ -1,0 +1,80 @@
+# A speedran thingy
+# 
+#
+# KEY (NOTE: If we ever want to change the tileset to something else, then this'll have to be
+# changed as well):
+#	ADDITIONAL NOTE: I'm currently in the process of making a map that uses black dots to
+#	show the borders of each tile, so if I'm saying "first tile", "second tile", etc., then
+#	I'm referring to wrt that (or if you can eyeball it, eyeball it :D)
+#
+# GENERAL KEY
+#
+#	"short term here" - description of the term - the texture's index (going from left to right starting from the first tile at (0,0)) - (whether the term can be walked over)
+#	EXAMPLE: hi - this is a really REALLY good description - -69 - false
+#
+#	GRASS 'N DIRT
+		dp - dirt patch - 0 - true
+		sgp - small grass patch - 1 - true
+		hp1 - horizontal grass path half 1 - 2 - true
+		hp2 - horizontal grass path half 2 - 3 - true
+		vp1 - vertical grass path half 1 - 10 - true
+		vp2 - vertial grass path half 2 - 20 - true
+		tldp - top left dirt path - 11 - true
+		trdp - top right dirt path - 12 - true
+		bldp - bottom left dirt path - 21 - true
+		brdp - bottom right dirt path - 22 - true
+		tlgp - top left grass path - 13 - true
+		trgp - top right grass path - 14 - true
+		blgp - bottom left grass path - 23 - true
+		brgp - bottom right grass path - 24 - true
+
+#	ROAD & SIDEWALKS
+		er - empty road - 6 - true
+		bsr - bottom strip road - 7 - true
+		rsr - right shrip road - 8 - true
+		lsr - left strip road - 9 - true
+		tsr - top strip road - 17 - true
+		sw - sidewalk - 18 - true
+		dsw - damaged sidewalk - 19 - true
+
+#	MISC.
+		tlr - top left roof - 37 - false
+		tmr - top middle roof - 38 - false
+		trr - top right roof - 39 - false
+		mlr - middle left roof - 47 - false
+		mmr - middle middle roof - 48 - false
+		mrr - middle right roof - 49 - false
+		blr - bottom left roof - 57 - false
+		bmr - bottom middle roof - 58 - false
+		brr - bottom right roof - 59 - false
+
+# KEY
+#	to create the tilemap itself, you must separate tiles with ','. If you're ready to move onto
+#	the next row, just use a new line.
+#	in addition, each row must have the same number of elements to work. The program will crash
+#	if this isn't considered.
+#	
+# EXAMPLE OF A WORKING TILEMAP (comment this out or delete it for an actual level):
+sgp, sgp, sgp, sgp, sgp, hp1, dp, hp2, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp
+sgp, sgp, sgp, sgp, sgp, hp1, dp, hp2, sgp, sgp, sgp, sgp, tlr, tmr, trr, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp
+sgp, sgp, sgp, sgp, sgp, hp1, dp, hp2, sgp, tlr, trr, sgp, blr, bmr, brr, tlgp, trgp, sgp, sgp, sgp, tlr, tmr, trr, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp
+sgp, sgp, tlr, trr, sgp, hp1, dp, hp2, sgp, blr, brr, sgp, sgp, sgp, sgp, blgp, brgp, tlgp, trgp, sgp, blr, bmr, brr, sgp, sgp, tlr, tmr, trr, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp
+sgp, sgp, mlr, mrr, sgp, hp1, dp, hp2, sgp, sgp, sgp, sgp, sgp, tlgp, trgp, sgp, sgp, blgp, brgp, sgp, sgp, sgp, sgp, sgp, sgp, blr, bmr, brr, sgp, tlr, tmr, trr, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp
+sgp, sgp, blr, brr, sgp, hp1, dp, bldp, vp1, vp1, vp1, vp1, vp1, brdp, hp2, sgp, tlr, trr, sgp, sgp, sgp, tlr, trr, sgp, sgp, sgp, sgp, tlgp, trgp, blr, bmr, brr, sgp, sgp, tlr, tmr, trr, sgp, sgp, sgp
+sgp, sgp, sgp, sgp, sgp, hp1, dp, tldp, vp2, vp2, vp2, vp2, vp2, trdp, hp2, sgp, mlr, mrr, sgp, sgp, sgp, blr, brr, sgp, sgp, sgp, sgp, blgp, brgp, sgp, sgp, sgp, sgp, sgp, blr, bmr, brr, sgp, sgp, sgp
+sgp, tlgp, vp1, vp1, vp1, brdp, dp, hp2, sgp, sgp, sgp, sgp, sgp, hp1, hp2, sgp, mlr, mrr, tlgp, trgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, tlgp, trgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp
+sgp, blgp, vp2, vp2, vp2, trdp, dp, hp2, sgp, sgp, sgp, sgp, sgp, hp1, hp2, sgp, mlr, mrr, hp1, hp2, sgp, sgp, sgp, tlgp, trgp, sgp, sgp, tlr, trr, blgp, brgp, sgp, sgp, sgp, sgp, sgp, sgp, tlgp, vp1, vp1
+sgp, sgp, sgp, sgp, sgp, hp1, dp, hp2, sgp, sgp, tlr, trr, sgp, hp1, hp2, sgp, blr, brr, blgp, brgp, sgp, sgp, sgp, blgp, brgp, sgp, sgp, blr, brr, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, hp1, dp, dp
+sgp, sgp, tlr, trr, sgp, hp1, dp, hp2, sgp, sgp, blr, brr, sgp, hp1, hp2, sgp, sgp, sgp, tlr, trr, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, tlgp, trgp, sgp, sgp, tlgp, brdp, dp, dp
+sgp, sgp, blr, brr, sgp, hp1, dp, hp2, sgp, sgp, sgp, sgp, sgp, hp1, hp2, sgp, sgp, sgp, blr, brr, sgp, tlr, trr, sgp, sgp, sgp, tlr, trr, sgp, sgp, sgp, sgp, hp1, hp2, sgp, sgp, hp1, dp, dp, dp
+sgp, sgp, sgp, sgp, sgp, hp1, dp, hp2, sgp, tlr, trr, sgp, sgp, hp1, hp2, sgp, sgp, sgp, sgp, sgp, sgp, blr, brr, sgp, sgp, sgp, blr, brr, sgp, sgp, sgp, sgp, blgp, brgp, sgp, tlgp, brdp, dp, dp, dp
+sgp, tlr, trr, sgp, sgp, hp1, dp, hp2, sgp, mlr, mrr, sgp, sgp, blgp, brgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, tlgp, brdp, dp, dp, dp, dp
+sgp, blr, brr, sgp, sgp, hp1, dp, hp2, sgp, blr, brr, sgp, tlr, tmr, trr, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, tlgp, vp1, brdp, dp, dp, dp, dp, dp
+sgp, sgp, sgp, tlr, trr, hp1, dp, hp2, sgp, sgp, sgp, sgp, blr, bmr, brr, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, tlgp, vp1, brdp, dp, dp, dp, dp, dp, dp, dp
+sgp, sgp, sgp, mlr, mrr, hp1, dp, hp2, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, tlr, tmr, trr, sgp, sgp, tlr, tmr, trr, sgp, sgp, sgp, sgp, sgp, tlgp, brdp, dp, dp, dp, dp, dp, dp, dp, dp, dp
+tlr, trr, sgp, blr, brr, hp1, dp, hp2, sgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, blr, bmr, brr, sgp, sgp, mlr, mmr, mrr, sgp, sgp, sgp, tlgp, vp1, brdp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp
+blr, brr, tlgp, trgp, tlgp, brdp, dp, bldp, vp1, vp1, vp1, vp1, vp1, trgp, sgp, sgp, sgp, sgp, sgp, sgp, sgp, blr, bmr, brr, sgp, sgp, tlgp, brdp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp
+sgp, sgp, blgp, brgp, blgp, trdp, dp, dp, dp, dp, dp, dp, dp, hp2, sgp, sgp, sgp, tlgp, trgp, sgp, sgp, tlgp, trgp, sgp, tlgp, vp1, brdp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp
+sgp, sgp, tlr, tmr, trr, hp1, dp, tldp, vp2, vp2, vp2, vp2, vp2, brgp, sgp, sgp, sgp, hp1, hp2, sgp, sgp, blgp, brgp, tlgp, brdp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp
+sgp, sgp, blr, bmr, brr, hp1, dp, hp2, sgp, sgp, sgp, sgp, sgp, tlr, trr, sgp, sgp, blgp, brgp, sgp, sgp, tlgp, vp1, brdp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp
+sgp, sgp, sgp, sgp, sgp, hp1, dp, hp2, sgp, sgp, sgp, sgp, sgp, blr, brr, sgp, sgp, sgp, sgp, sgp, sgp, hp1, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp, dp

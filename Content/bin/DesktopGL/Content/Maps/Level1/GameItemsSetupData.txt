@@ -1,0 +1,23 @@
+//Format for gameItem spawn data - {type, map index.x, map index.y, x, y} //
+Fist,0,0,800,50
+Handgun,0,0,1200,900
+
+MedKit,0,1,1200,400
+Rifle,0,1,700,800
+
+Fist,0,2,1800,300
+MedKit,0,2,700,800
+
+Shotgun,1,2,1600,200
+Handgun,1,2,700,800
+
+Rifle,2,2,1300,200
+MedKit,2,2,200,800
+
+Fist,2,1,1000,300
+MedKit,2,1,1200,800
+
+Rifle,2,0,800,300
+Fist,2,0,1200,900
+
+Fist,3,0,600,800
